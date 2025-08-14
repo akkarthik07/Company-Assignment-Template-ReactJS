@@ -1,0 +1,76 @@
+.users-list {
+  display: grid;
+  grid-template-columns: 1fr; /* default: one column */
+  gap: 16px; /* spacing between items */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.user-item {
+  background-color: #f9f9f9;
+  margin: 12px 0;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.2s ease;
+  border-left: 5px solid #4f6ef7; /* subtle accent */
+}
+
+.user-item:hover {
+  background-color: #eef3ff;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-3px);
+}
+
+.user-item h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.username {
+  font-size: 0.9rem;
+  color: #777;
+  font-weight: normal;
+  margin-left: 6px;
+}
+
+.user-item p {
+  margin: 4px 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.user-item a {
+  color: #4f6ef7;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.user-item a:hover {
+  text-decoration: underline;
+}
+
+.user-item p:last-child {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .users-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 576px) {
+  .user-item {
+    padding: 14px;
+  }
+  .user-item h3 {
+    font-size: 1.05rem;
+  }
+}
